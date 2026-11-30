@@ -30,25 +30,24 @@ window.addEventListener('DOMContentLoaded', async() => {
 
 //console.log(uzik);
 
-kupak.addEventListener('click', async () => {
+tarolo.addEventListener('click', async () => {
     if (zarva) {
         zarva = false
-        kupak.classList.remove("zar")
-        kupak.classList.add("nyit")
+        tarolo.classList.remove("zar")
+        tarolo.classList.add("nyit")
         console.log(zarva);  
 
         setTimeout(() => {
-            if (zarva = false) {
                 szoveg.textContent = uzik[Math.floor(Math.random() * uzik.length)];
-            }
-        }, 300)
+                console.log(szoveg.textContent)
+            }, 300)
     }
 
     else {
         zarva = true
         szoveg.textContent = ""
-        kupak.classList.remove("nyit")
-        kupak.classList.add("zar")
+        tarolo.classList.remove("nyit")
+        tarolo.classList.add("zar")
         console.log(zarva);  
     }
 });
